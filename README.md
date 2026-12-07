@@ -46,6 +46,22 @@ The playlist snapshot checked on 2026-12-07 had 698 entries and 698 unique `tvg-
 | **Unique IDs across all eleven** | **334 / 698** |
 
 The combined map adds **107 IDs** beyond the original IptvX-only map. **364 IDs** currently have no exact match in these eleven catalogues. Counts above are exact playlist-ID matches; successful programme retrieval is verified separately by the build and published guide.
+
+## Additional upstream candidates checked (2026-12-07)
+
+No new mapping was accepted from this pass:
+
+| Candidate | Finding |
+|---|---|
+| [FreeEPG Russia](https://www.free-epg.de/countries/ru) | Active Russian XMLTV feed; catalogue IDs use forms such as `2x2.ru`, not the playlist's exact `2x2.ru@SD`. No automatic mapping. |
+| [EPG.today](https://epg.today/free) | Weekly Russia/CIS feed covers 2026-12-06 to 2026-12-12; the compressed XMLTV could not be inspected for exact IDs in this run. |
+| [tv.dir.bg](https://github.com/iptv-org/epg/tree/master/sites/tv.dir.bg) | Active scraper; its two exact playlist IDs are already covered by other sources. Public TV1000 schedule page still displayed 2026-10-26. |
+| [tv.post.lu](https://github.com/iptv-org/epg/tree/master/sites/tv.post.lu) | Russian-language `vijuTV1000russkoe.ru@SD` is already mapped by existing sources; live API programme response was not independently verified. |
+| [tv.blue.ch](https://github.com/iptv-org/epg/tree/master/sites/tv.blue.ch) | Exact Russian-channel IDs found are already covered elsewhere; no additional unique playlist IDs. |
+| [go3.ee](https://github.com/iptv-org/epg/tree/master/sites/go3.ee) | Active scraper, but its channel catalogue has empty `xmltv_id` values. |
+| [vantagetv.ee](https://github.com/iptv-org/epg/tree/master/sites/vantagetv.ee) | Four active catalogue entries; none matches the current Russian playlist. |
+| [Runigma](https://runigma.com.ua/EPG/1w.php) | Satellite/IPTV source configuration found, but the latest published satellite EPG timestamp shown was 2026-10-27; stale for this run. |
+
 ## Repository files
 
 - [channels.xml](./channels.xml) — upstream source/site IDs mapped to playlist `tvg-id` values.
