@@ -28,25 +28,24 @@ The guide is not a static channel list: it contains actual `<channel>` and `<pro
 
 ## Exact channel-ID cross-check
 
-The playlist snapshot used for this comparison had 657 entries and 657 unique `tvg-id` values. These were compared against eleven upstream channel catalogues:
+The playlist snapshot checked on 2026-12-07 had 698 entries and 698 unique `tvg-id` values. These were compared against eleven upstream channel catalogues:
 
 | Source catalogue | Exact playlist IDs mapped |
 |---|---:|
-| epg.iptvx.one | 229 |
-| tv.mail.ru | 228 |
-| ctc.ru | 1 |
-| galamtv.kz | 11 |
+| 9tv.co.il | 1 |
 | cgates.lt | 4 |
-| teliatv.ee (Russian feed) | 14 |
-| magticom.ge (Russian channels) | 3 |
-| horizon.tv (Slovakia) | 1 |
+| ctc.ru | 1 |
+| epg.iptvx.one | 227 |
+| galamtv.kz | 11 |
+| horizon.tv | 1 |
+| magticom.ge | 3 |
 | programetv.ro | 1 |
-| tv.blue.ch (Switzerland) | 1 |
-| 9tv.co.il (Israel, Russian-language) | 1 |
-| **Unique IDs across all eleven** | **338 / 657** |
+| teliatv.ee | 14 |
+| tv.blue.ch | 1 |
+| tv.mail.ru | 226 |
+| **Unique IDs across all eleven** | **334 / 698** |
 
-The combined map adds **109 IDs** beyond the original IptvX-only map. **319 IDs** had no exact match in those eleven catalogues at the time of the comparison. Counts above are exact playlist-ID matches; successful programme retrieval is verified separately by the build and published guide.
-
+The combined map adds **107 IDs** beyond the original IptvX-only map. **364 IDs** currently have no exact match in these eleven catalogues. Counts above are exact playlist-ID matches; successful programme retrieval is verified separately by the build and published guide.
 ## Repository files
 
 - [channels.xml](./channels.xml) — upstream source/site IDs mapped to playlist `tvg-id` values.

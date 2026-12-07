@@ -2,7 +2,7 @@
 <!--
   Exact tvg-id cross-match against iptv-org/languages/rus.m3u.
   Source catalogues: epg.iptvx.one, tv.mail.ru, ctc.ru, galamtv.kz, cgates.lt, teliatv.ee, magticom.ge, horizon.tv, programetv.ro, tv.blue.ch, 9tv.co.il.
-  338 unique playlist IDs matched out of 657; 319 unmatched in the 2026-11-23 snapshot.
+  334 unique playlist IDs matched out of 698; 364 unmatched in the 2026-12-07 snapshot.
   Repeated xmltv_id values from different source sites are intentional alternatives.
 -->
 <channels>
